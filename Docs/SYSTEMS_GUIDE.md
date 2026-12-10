@@ -2218,7 +2218,7 @@ it coexists with hit flashes and colour tells.
 
 ## 11. Sizes and proportions
 
-### The size ladder (also in CLAUDE.md)
+### The size ladder
 1 tile = 32 px floor tile. Characters get clearly different sizes and the boss dwarfs the player.
 
 | Thing | Size (tiles) |

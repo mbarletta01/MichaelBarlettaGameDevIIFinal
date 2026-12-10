@@ -2,7 +2,7 @@
 
 ## What we have now
 - **Goal:** a demo dungeon someone else can playtest from a build.
-- **The open list for that goal** (from CLAUDE.md):
+- **The open list for that goal:**
   - a room-building kit (tilemaps)
   - per-room encounters
   - gamepad HUD and menus
