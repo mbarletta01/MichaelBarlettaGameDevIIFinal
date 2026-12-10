@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 659bdbf305020754f9cffc8c668d2eb4
+timeCreated: 1447941585
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Effects/Thunder.controller
+  uploadId: 714070

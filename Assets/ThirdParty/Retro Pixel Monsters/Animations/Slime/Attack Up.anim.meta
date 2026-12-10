@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: afb526dcaa3f5b447b0c1e6edf613042
+timeCreated: 1446726395
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Slime/Attack Up.anim
+  uploadId: 714070

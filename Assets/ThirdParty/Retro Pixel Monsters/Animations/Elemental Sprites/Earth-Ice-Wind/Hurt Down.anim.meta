@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: be86088f9e8fe7b4eb6e1db8baa70f85
+timeCreated: 1445985441
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Earth-Ice-Wind/Hurt Down.anim
+  uploadId: 714070

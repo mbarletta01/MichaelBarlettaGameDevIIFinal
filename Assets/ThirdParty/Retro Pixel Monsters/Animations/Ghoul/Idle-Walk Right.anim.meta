@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ea852caba1342f54b8552cd09af91bd3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Ghoul/Idle-Walk Right.anim
+  uploadId: 714070

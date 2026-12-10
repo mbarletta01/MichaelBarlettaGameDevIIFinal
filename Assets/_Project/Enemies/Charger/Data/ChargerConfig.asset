@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e435a32a6c74bf44d978f21f3d64ca8c, type: 3}
+  m_Name: ChargerConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.ChargerConfig
+  moveSpeed: 2
+  acceleration: 20
+  turnSpeed: 240
+  detectionRange: 10
+  chaseRange: 20
+  noticeDelay: 0.4
+  cooldownRandomness: 0.25
+  usesAttackTurns: 1
+  waitDistance: 4
+  waitStrafeSpeedMultiplier: 0.45
+  strafeSwitchInterval: {x: 0.8, y: 2}
+  strafePauseChance: 0.3
+  chargeTriggerRange: 6
+  cooldown: 1.5
+  windup: 1
+  aimTrackFraction: 0.6
+  chargeSpeed: 9
+  chargeAcceleration: 60
+  maxChargeDistance: 7
+  overshootAfterMiss: 1.5
+  skidDeceleration: 25
+  skidHitSpeedFraction: 0.5
+  maxWallBounces: 1
+  bounceSpeedRetention: 0.4
+  crashRecoilFraction: 0.25
+  wallCrashStun: 1
+  damage: 20
+  knockbackSpeed: 12
+  hitRadius: 0.6
+  allyDamageMultiplier: 1
+  hitstop: 0.08
+  recovery: 1.1

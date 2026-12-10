@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a4cb664ca3f54917bdd0bc569a7ff7d, type: 3}
+  m_Name: Bow_Light
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.ShotMoveSettings
+  damage: 6
+  knockbackSpeed: 3
+  knockbackAwayFromAttacker: 0
+  hitstop: 0.03
+  guardDamage: 6
+  damageType: {fileID: 0}
+  onHitDamageOverTime: {fileID: 0}
+  attackTag: {fileID: 11400000, guid: 21e779aadc99746cca3deae67c998842, type: 2}
+  windup: 0.1
+  active: 0.05
+  recovery: 0.18
+  recoveryDeceleration: 60
+  walkSpeedWhileAttacking: 0.6
+  moveCancelsRecoveryAfter: 0.05
+  assistRange: 9
+  assistAngle: 0
+  chainAfter: 0.05
+  dodgeCancelsRecovery: 1
+  dodgeCancelAfter: 0
+  skillCancelsRecovery: 1
+  skillCancelAfter: 0
+  energyOnHit: 6
+  arrowSpeed: 18
+  arrowRange: 9
+  arrowRadius: 0.2
+  pierce: 0

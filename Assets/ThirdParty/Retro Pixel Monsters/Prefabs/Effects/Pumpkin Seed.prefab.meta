@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: ed8c168f62484c84e9c618175a8e1408
+labels:
+- 2D
+- Monster
+- Monsters
+- Pixel
+- Pixelart
+- Sprite
+- Spritesheet
+timeCreated: 1474459972
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Prefabs/Effects/Pumpkin Seed.prefab
+  uploadId: 714070

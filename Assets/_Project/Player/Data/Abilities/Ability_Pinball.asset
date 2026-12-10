@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a87c69b3470454844a392b54b1d74179, type: 3}
+  m_Name: Ability_Pinball
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.AbilityDefinition
+  id: 36031b5e1993449608232cc2546ff07c
+  displayName: Pinball
+  description: Launch and bank off walls and enemies. Tap as you bounce to flip.
+  icon: {fileID: 0}
+  placeholderColor: {r: 0.95, g: 0.55, b: 0.75, a: 1}
+  shortTag: 

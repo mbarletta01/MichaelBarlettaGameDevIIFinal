@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 678baddad099a3e46a283976deba1ab7, type: 3}
+  m_Name: Speaker_Guard
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.SpeakerDefinition
+  id: bd46333abf18796409df1556dbdd2415
+  displayName: Guard
+  tagName: 
+  portrait: {fileID: -7527145504033472756, guid: 3019a2374024c014c9da120dc3c2e792, type: 3}
+  expressions: []

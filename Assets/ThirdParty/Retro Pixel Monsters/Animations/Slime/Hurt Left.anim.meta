@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 053af65484575fe42a2a47b81c750cfe
+timeCreated: 1446725352
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Slime/Hurt Left.anim
+  uploadId: 714070

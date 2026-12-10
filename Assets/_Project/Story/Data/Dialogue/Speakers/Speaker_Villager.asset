@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 678baddad099a3e46a283976deba1ab7, type: 3}
+  m_Name: Speaker_Villager
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.SpeakerDefinition
+  id: 7fedc84439cdb3f4bbfa50d1f70d6537
+  displayName: Villager
+  tagName: 
+  portrait: {fileID: -7527145504033472756, guid: 1c574a008f5239340ac239b048968c90, type: 3}
+  expressions: []

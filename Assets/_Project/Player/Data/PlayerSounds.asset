@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e00d3c122b8960845a2f2ee85df72c2d, type: 3}
+  m_Name: PlayerSounds
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.PlayerSoundsConfig
+  swing: {fileID: 11400000, guid: b03a2909e84f04546983ae9faff7dc28, type: 2}
+  dodge: {fileID: 11400000, guid: ccb630684ad6e804ebc617649fa6680b, type: 2}
+  guardUp: {fileID: 0}
+  heavyFullCharge: {fileID: 0}
+  skillLaunch: {fileID: 11400000, guid: af188041b74582b4b9214928e89a0c4d, type: 2}
+  ricochetBeat: {fileID: 11400000, guid: 4b000a7ec72445e4f8ff940a26ee6579, type: 2}
+  ricochetPerfect: {fileID: 11400000, guid: 33d38d4c135f1924d8f001855d8ce985, type: 2}
+  ricochetGood: {fileID: 11400000, guid: 06564b348d1fac246b8972abdbc49dc7, type: 2}
+  ricochetMiss: {fileID: 11400000, guid: 807df9af58ddce6448d73fea60c13b67, type: 2}
+  ricochetEarly: {fileID: 11400000, guid: c570f42ec190f3a43bee6b5104c6829d, type: 2}
+  ricochetChainBroken: {fileID: 0}

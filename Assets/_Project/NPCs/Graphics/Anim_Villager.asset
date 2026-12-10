@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c5b6d40aa80a02e4bada7d15484aa1e7, type: 3}
+  m_Name: Anim_Villager
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.SpriteAnimationSet
+  drawSize: 1
+  walkReferenceSpeed: 3
+  clips:
+  - Key: 0
+    FramesPerSecond: 1
+    Loop: 1
+    Down:
+    - {fileID: -1059020541, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Up:
+    - {fileID: -490358385, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Left:
+    - {fileID: 1127825202, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Right:
+    - {fileID: 1608854996, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+  - Key: 1
+    FramesPerSecond: 8
+    Loop: 1
+    Down:
+    - {fileID: -1059020541, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: 1433648900, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: -444505260, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: 254406358, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Up:
+    - {fileID: -490358385, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: -651203869, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: 1260872025, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: 1549060275, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Left:
+    - {fileID: 1127825202, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: -341915607, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: -1590218380, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: -215643534, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Right:
+    - {fileID: 1608854996, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: 283552591, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: -207574725, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: 118606570, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+  - Key: 2
+    FramesPerSecond: 1
+    Loop: 0
+    Down:
+    - {fileID: -1762671592, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Up:
+    - {fileID: -892415487, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Left:
+    - {fileID: -916136193, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Right:
+    - {fileID: 5138615, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+  - Key: 3
+    FramesPerSecond: 1
+    Loop: 0
+    Down:
+    - {fileID: 1267404288, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Up:
+    - {fileID: -1699470423, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Left:
+    - {fileID: -273981036, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Right:
+    - {fileID: -1484989565, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+  - Key: 4
+    FramesPerSecond: 1
+    Loop: 0
+    Down:
+    - {fileID: -1762671592, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Up:
+    - {fileID: -892415487, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Left:
+    - {fileID: -916136193, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Right:
+    - {fileID: 5138615, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+  - Key: 5
+    FramesPerSecond: 16
+    Loop: 1
+    Down:
+    - {fileID: -1059020541, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: 1608854996, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: -490358385, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    - {fileID: 1127825202, guid: 642a3683c9ba9af458c1ba5305179cb8, type: 3}
+    Up: []
+    Left: []
+    Right: []

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 74da4457f26555d46b1315a32e7bb721
+timeCreated: 1445984849
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Earth-Ice-Wind/Idle-Walk Down.anim
+  uploadId: 714070

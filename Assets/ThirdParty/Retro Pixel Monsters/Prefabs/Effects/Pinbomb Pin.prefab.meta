@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e29ac1332d037c64dbf44d0387d94116
+timeCreated: 1582847529
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Prefabs/Effects/Pinbomb Pin.prefab
+  uploadId: 714070

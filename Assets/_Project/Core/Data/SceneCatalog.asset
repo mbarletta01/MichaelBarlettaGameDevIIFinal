@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a4a8b0726da3934a9c07e696ff796d1, type: 3}
+  m_Name: SceneCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.SceneCatalog
+  menuSceneName: MainMenu
+  entries:
+  - Label: Playtest
+    SceneName: PT_00_Intro
+    Description: 'The playtest demo from the start: intro, tutorial, dungeon, boss.'
+  - Label: Arena
+    SceneName: Arena_01
+    Description: 'The real fight: four waves, then the boss.'
+  - Label: Boss Gym
+    SceneName: Gym_Boss
+    Description: Just the boss, on its own.
+  - Label: Enemy Gym
+    SceneName: Gym_Enemies
+    Description: Enemy encounters. Toggle the groups in the Hierarchy.
+  - Label: Movement Gym
+    SceneName: Gym_Movement
+    Description: Movement, attacks and dummies.
+  - Label: Social Room
+    SceneName: Room_Social
+    Description: Villagers, quests and a merchant. The east door leads to the Arena.
+  - Label: World Gym
+    SceneName: Gym_World
+    Description: 'Switches and gates: a 3-switch ricochet chain, a pinball-only switch, a toggle door, and a Charger to test fights.'
+  - Label: Dig Gym
+    SceneName: Gym_Dig
+    Description: 'Spin through soft ground: dirt that stays dug, dirt that seals behind you, and a gate race.'
+  - Label: Surfaces Gym
+    SceneName: Gym_Surfaces
+    Description: 'Floors: a sticky pool with a dummy and a grippy mat, and a hot stovetop that burns while you stand on it, with a Charger and a Shield.'
+  - Label: Wind Gym
+    SceneName: Gym_Wind
+    Description: Gusts blowing toward a row of pits (blow enemies in, stay out yourself) and a steady draft.
+  - Label: Shaders Gym
+    SceneName: Gym_Shaders
+    Description: 'Sprite effects: colour schemes, white hit flash, burn tint on a hot floor, ricochet target outline.'
+  - Label: Dark Gym
+    SceneName: Gym_Dark
+    Description: A dark room with torches you light by hitting them. Can you still read enemy warnings?
+  - Label: Weapons Gym
+    SceneName: Gym_Weapons
+    Description: 'One station per weapon: sword bushes, bow far switch, whip pocket switch, hammer cracked wall and pots. Equip in the bag (Tab).'
+  - Label: Upgrades Gym
+    SceneName: Gym_Upgrades
+    Description: Upgrade station + material, all weapons, fire element, fire-only torches, hammer window, dummy and armored dummy.

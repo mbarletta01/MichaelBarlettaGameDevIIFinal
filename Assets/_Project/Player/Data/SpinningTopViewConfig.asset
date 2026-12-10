@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 162a5cf2ee6ae4c0fa712e42e7c0f23b, type: 3}
+  m_Name: SpinningTopViewConfig
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.SpinningTopViewConfig
+  lineMaterial: {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  windingColor: {r: 1, g: 1, b: 1, a: 0.35}
+  readyColor: {r: 1, g: 0.9, b: 0.3, a: 0.8}
+  fullColor: {r: 1, g: 0.55, b: 0.1, a: 1}
+  pressNowColor: {r: 0.4, g: 1, b: 0.4, a: 1}
+  showRhythmPreview: 1
+  rhythmRestTime: 0.4
+  showPreviewApproachRing: 0
+  showPreviewBeatFlash: 0
+  showPathDots: 0
+  pathDotColor: {r: 1, g: 0.95, b: 0.8, a: 1}
+  pathDotSize: 0.0625
+  pathDotSpacing: 0.4
+  pathFlowSpeed: 1.2
+  pathStrongLegs: 2
+  pathStrongAlpha: 0.85
+  pathLaterAlpha: 0.4
+  pathFadePerLeg: 0.6
+  pathPotentialAlpha: 0.15
+  pathEndFade: 0.3
+  showGhost: 0
+  ghostColor: {r: 0.85, g: 0.95, b: 1, a: 0.45}
+  ghostTailCount: 4
+  ghostTailSpacing: 0.035
+  ghostScale: 0.9
+  rhythmRingOpacity: 0.8
+  showRouteLines: 0
+  firstArrowLength: 1.2
+  firstArrowWidth: 0.06
+  spinColor: {r: 1, g: 0.9, b: 0.6, a: 0.9}
+  spinVisualSpeed: 900
+  spinRingRadius: 0.55
+  spinRingArc: 270
+  spinRingWidth: 0.08
+  spinFlashDuration: 0.25
+  resultTextDuration: 0.45
+  perfectColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+  goodColor: {r: 0.4, g: 1, b: 0.4, a: 1}
+  earlyColor: {r: 1, g: 0.6, b: 0.15, a: 1}
+  missColor: {r: 1, g: 0.25, b: 0.25, a: 1}
+  resultFontSize: 20
+  perfectFontSize: 28
+  showReadout: 1
+  potentialColor: {r: 1, g: 1, b: 1, a: 0.15}
+  noTargetColor: {r: 1, g: 0.3, b: 0.3, a: 0.6}
+  markerPadding: 0.12
+  routeWidth: 0.06
+  potentialWidth: 0.04
+  markerWidth: 0.05
+  fightPreviewTargets: 3
+  firstMarkerWidth: 0.1
+  laterMarkerOpacity: 0.5
+  showRouteNumbers: 1
+  routeNumberFontSize: 10
+  puzzleRouteLines: 1
+  showHitNumbers: 0
+  hitNumberFontSize: 14
+  hitNumberGrowPerHit: 1.5
+  hitNumberMaxFontSize: 24
+  hitNumberHeight: 0.9
+  hitNumberRise: 1.4
+  hitNumberLifetime: 0.7
+  hitNumberPopScale: 1.6
+  hitNumberPopTime: 0.1
+  hitNumberColor: {r: 1, g: 1, b: 1, a: 1}
+  approachColor: {r: 1, g: 1, b: 1, a: 0.45}
+  lockedColor: {r: 0.55, g: 0.55, b: 0.55, a: 0.7}
+  ringStartSize: 1.5
+  targetRingOpacity: 0.55
+  beatPulseGrow: 0.3
+  beatPulseTime: 0.18
+  burstDuration: 0.25
+  burstSize: 1.2
+  comboPopExtraSize: 6
+  approachWidth: 0.05
+  targetRingWidth: 0.07
+  burstWidth: 0.08
+  trailCool: {r: 1, g: 1, b: 1, a: 0.45}
+  trailHot: {r: 1, g: 0.35, b: 0.1, a: 0.9}
+  trailHotAtHits: 5
+  trailWidth: 0.2
+  trailTime: 0.3
+  showTimingMeter: 1
+  meterWidth: 360
+  meterLinger: 2.5
+  bounceMarkerColor: {r: 1, g: 1, b: 1, a: 0.5}
+  flipRuinedColor: {r: 1, g: 0.3, b: 0.3, a: 0.7}
+  bounceMarkerRadius: 0.25
+  previewEndOpacity: 0.3
+  previewWidth: 0.06
+  arrowLength: {x: 1, y: 3}
+  arrowWidth: 0.06
+  spinMeterColor: {r: 1, g: 0.9, b: 0.6, a: 0.9}
+  whipZoneMarkColor: {r: 1, g: 1, b: 1, a: 0.9}
+  spinMeterSize: {x: 48, y: 6}

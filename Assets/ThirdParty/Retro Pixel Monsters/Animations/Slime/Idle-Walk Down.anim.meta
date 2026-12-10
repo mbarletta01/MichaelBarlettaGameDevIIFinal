@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 441dd542907600148a808bb73b2bf53b
+timeCreated: 1446724835
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Slime/Idle-Walk Down.anim
+  uploadId: 714070

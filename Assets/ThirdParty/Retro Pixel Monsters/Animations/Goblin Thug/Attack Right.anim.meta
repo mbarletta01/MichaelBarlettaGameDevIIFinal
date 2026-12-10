@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: f47252720f8bc7e418f8c38e30c8736b
+timeCreated: 1446650924
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Goblin Thug/Attack Right.anim
+  uploadId: 714070

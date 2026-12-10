@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: fe38c8deec251b54ba8a87f559b96b8c
+labels:
+- 2D
+- Monster
+- Monsters
+- Pixel
+- Pixelart
+- Sprite
+- Spritesheet
+timeCreated: 1446723441
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: -1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Prefabs/Goblin Thug (Green).prefab
+  uploadId: 714070

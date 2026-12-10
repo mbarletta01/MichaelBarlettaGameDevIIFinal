@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 68f8b55159cb74f448a718b80a065384
+timeCreated: 1446738715
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Walk Up.anim
+  uploadId: 714070

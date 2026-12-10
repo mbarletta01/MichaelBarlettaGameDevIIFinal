@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fc99443c5f9c62a459e4abf801711a70
+timeCreated: 1446726204
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Slime/Attack Down.anim
+  uploadId: 714070

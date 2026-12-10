@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7aa26a01a72af114f8d0b4b7ccd2f8fa, type: 3}
+  m_Name: CombatFeedbackConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.CombatFeedbackConfig
+  shakeOnEnemyHit: 0.1
+  shakeOnPlayerHit: 0.16
+  shakeOnBlock: 0.03
+  shakeOnPerfectGuard: 0.08
+  shakeOnKill: 0.25
+  shakeOnBlast: 0.22
+  shakeDuration: 0.18
+  shakeDirectionality: 0.7
+  shakeDuringHitstop: 1
+  killFreeze: 0.06
+  killPunch: 0.03
+  killPunchTime: 0.18
+  clearedFreeze: 0.15
+  clearedSlowScale: 0.35
+  clearedSlowSeconds: 0.5
+  clearedPunch: 0.06
+  clearedPunchTime: 0.35
+  guardBreakFreeze: 0.1
+  shakeOnGuardBreak: 0.14
+  sparksOnGuardBreak: 20
+  guardBreakSparksReduced: 0.4
+  guardBreakColor: {r: 1, g: 0.85, b: 0.3, a: 1}
+  shudderAmount: 0.09
+  shudderTime: 0.14
+  shudderPeriod: 0.03
+  sparksOnEnemyHit: 6
+  sparksOnPlayerHit: 8
+  sparksOnBlock: 4
+  sparksOnPerfectGuard: 12
+  sparksOnKill: 24
+  sparksOnBlast: 24
+  sparkSpeed: {x: 4, y: 9}
+  sparkDrag: 14
+  sparkLifetime: 0.28
+  sparkSize: 0.16
+  sparkSpread: 90
+  burstSizeMultiplier: 1.5
+  enemyHitColor: {r: 1, g: 0.95, b: 0.7, a: 1}
+  playerHitColor: {r: 1, g: 0.3, b: 0.3, a: 1}
+  blockColor: {r: 0.6, g: 0.8, b: 1, a: 1}
+  perfectGuardColor: {r: 1, g: 1, b: 0.4, a: 1}
+  killColor: {r: 1, g: 1, b: 1, a: 1}
+  blastColor: {r: 1, g: 0.6, b: 0.2, a: 1}

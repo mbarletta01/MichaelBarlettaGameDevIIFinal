@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5790579dd3d08244db6780fb7212f03f
+timeCreated: 1446738787
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Hurt Down.anim
+  uploadId: 714070

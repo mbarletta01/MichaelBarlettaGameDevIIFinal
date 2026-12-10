@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73aa3de358d83e542afd473b1bd6d21e, type: 3}
+  m_Name: ShieldEnemyConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.ShieldEnemyConfig
+  moveSpeed: 1.6
+  acceleration: 20
+  turnSpeed: 90
+  detectionRange: 10
+  chaseRange: 20
+  noticeDelay: 0.4
+  cooldownRandomness: 0.25
+  usesAttackTurns: 1
+  waitDistance: 4
+  waitStrafeSpeedMultiplier: 0.45
+  strafeSwitchInterval: {x: 0.8, y: 2}
+  strafePauseChance: 0.3
+  guardArc: 140
+  blockedKnockbackFraction: 0.2
+  blockHitstop: 0.05
+  approachStopDistance: 1.3
+  protectSearchRadius: 6
+  protectDistance: 1.5
+  bashTriggerRange: 1.6
+  bashCooldown: 1.5
+  bashWindup: 0.5
+  bashActive: 0.12
+  bashRecovery: 0.6
+  bashReach: 1.4
+  bashWidth: 1.6
+  bashStartOffset: 0.3
+  bashDamage: 12
+  bashKnockback: 14
+  bashHitstop: 0.07

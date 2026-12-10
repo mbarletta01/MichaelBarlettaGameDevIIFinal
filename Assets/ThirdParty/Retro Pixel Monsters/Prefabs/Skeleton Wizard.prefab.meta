@@ -1,0 +1,24 @@
+fileFormatVersion: 2
+guid: 0d0b012c83576fc45b1a7bb837d1193e
+labels:
+- 2D
+- Monster
+- Monsters
+- Pixel
+- Pixelart
+- Sprite
+- Spritesheet
+timeCreated: 1447162772
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: -1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Prefabs/Skeleton Wizard.prefab
+  uploadId: 714070

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 767eef0e02e00644d88afb424391b73c
+timeCreated: 1446032528
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Fire/Hurt Right.anim
+  uploadId: 714070

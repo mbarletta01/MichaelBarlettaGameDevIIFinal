@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 648ecd8a3c3aa0e40b7c00034ce32fd3
+timeCreated: 1582830669
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Pinbomb/Proximity Blink Down.anim
+  uploadId: 714070

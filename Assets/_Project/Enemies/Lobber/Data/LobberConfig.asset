@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c93b41104e84da44ca23f23b08cd2d4f, type: 3}
+  m_Name: LobberConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.LobberConfig
+  moveSpeed: 2.2
+  acceleration: 20
+  turnSpeed: 360
+  detectionRange: 11
+  fleeRange: 3
+  preferredMaxRange: 6
+  fleeSpeedMultiplier: 1.2
+  attackRange: 8
+  cooldown: 2.5
+  windup: 0.4
+  leadTarget: 0
+  flightTime: 0.9
+  impactRadius: 1
+  impactDamage: 10
+  impactKnockback: 6
+  hazardRadius: 1.3
+  hazardDuration: 3
+  hazardTickInterval: 0.5
+  hazardTickDamage: 4
+  hazardHurtsEnemies: 1
+  maxActiveHazards: 3

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 082f5615ba987b64eb2b6b7e9c930b21
+timeCreated: 1446740140
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Attack Up.anim
+  uploadId: 714070

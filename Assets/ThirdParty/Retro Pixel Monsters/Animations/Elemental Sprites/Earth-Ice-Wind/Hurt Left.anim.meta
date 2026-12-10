@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 481beaa4b6334494280473996f14f4d9
+timeCreated: 1445985534
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Earth-Ice-Wind/Hurt Left.anim
+  uploadId: 714070

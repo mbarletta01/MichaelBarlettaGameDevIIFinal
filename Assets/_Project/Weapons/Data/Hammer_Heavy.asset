@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 70950f9c022444d1888c8d11bea06e09, type: 3}
+  m_Name: Hammer_Heavy
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.ConeSlamMoveSettings
+  damage: 15
+  knockbackSpeed: 6
+  knockbackAwayFromAttacker: 0
+  hitstop: 0.06
+  guardDamage: 15
+  damageType: {fileID: 0}
+  onHitDamageOverTime: {fileID: 0}
+  attackTag: {fileID: 11400000, guid: d9b6c6df376014691bff788808874cc5, type: 2}
+  windup: 0.25
+  active: 0.1
+  recovery: 0.4
+  recoveryDeceleration: 60
+  walkSpeedWhileAttacking: 0
+  moveCancelsRecoveryAfter: 0.12
+  assistRange: 0
+  assistAngle: 0
+  chainAfter: 0.15
+  dodgeCancelsRecovery: 1
+  dodgeCancelAfter: 0
+  skillCancelsRecovery: 1
+  skillCancelAfter: 0
+  energyOnHit: 6
+  minChargeTime: 0.3
+  fullChargeTime: 1
+  chargeCurve:
+    useCurve: 1
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 2
+        outSlope: 2
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  damageAtFullCharge: 40
+  knockbackAtFullCharge: 14
+  chargeMoveSpeedMultiplier: 0.35
+  guardDamageAtFullCharge: 40
+  breaksGuard: 1
+  guardBreakMinCharge: 1
+  coneAngle: 70
+  rangeMin: 2
+  rangeMax: 3.5
+  waveDuration: 0.1

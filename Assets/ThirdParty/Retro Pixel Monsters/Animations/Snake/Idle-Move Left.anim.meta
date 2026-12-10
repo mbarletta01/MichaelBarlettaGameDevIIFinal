@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 5024de1f57d43e748b8bd16cc6400cbc
+timeCreated: 1582838085
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Snake/Idle-Move Left.anim
+  uploadId: 714070

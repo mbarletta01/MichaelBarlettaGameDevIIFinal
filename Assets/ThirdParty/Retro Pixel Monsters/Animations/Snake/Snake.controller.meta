@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6b02eb29ec46f024596139bc949212c0
+timeCreated: 1582835322
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Snake/Snake.controller
+  uploadId: 714070

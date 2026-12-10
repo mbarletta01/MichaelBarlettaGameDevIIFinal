@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64229882987d4f543a2af8ca0e86bd51, type: 3}
+  m_Name: Whip_Light
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.PlayerAttackConfig
+  damage: 8
+  knockbackSpeed: 6
+  knockbackAwayFromAttacker: 0
+  hitstop: 0.05
+  guardDamage: 8
+  damageType: {fileID: 0}
+  onHitDamageOverTime: {fileID: 0}
+  attackTag: {fileID: 11400000, guid: 7900aee1b60304317866352aa5595f71, type: 2}
+  windup: 0.1
+  active: 0.07
+  recovery: 0.25
+  recoveryDeceleration: 60
+  walkSpeedWhileAttacking: 0.4
+  moveCancelsRecoveryAfter: 0.1
+  assistRange: 0
+  assistAngle: 0
+  chainAfter: 0.08
+  dodgeCancelsRecovery: 1
+  dodgeCancelAfter: 0
+  skillCancelsRecovery: 1
+  skillCancelAfter: 0
+  energyOnHit: 8
+  reach: 2.8
+  width: 0.45
+  offset: 0.1
+  lungeDistance: 0
+  lungeCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.3
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 0.35
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  momentumCarry: 0

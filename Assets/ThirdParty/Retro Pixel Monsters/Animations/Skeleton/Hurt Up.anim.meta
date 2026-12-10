@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 295bd077ba7c07f4ea1076d547d23979
+timeCreated: 1446739262
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Hurt Up.anim
+  uploadId: 714070

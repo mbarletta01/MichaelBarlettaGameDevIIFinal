@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ac8498be44c4be14a9a8aa8d0815c0fc
+timeCreated: 1446648899
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Goblin Thug/Goblin Thug (Green).controller
+  uploadId: 714070

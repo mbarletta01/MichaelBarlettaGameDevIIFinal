@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c7c6f1ff096a9a54f8b34d862dc555ad
+timeCreated: 1446649725
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Goblin Thug/Walk Up.anim
+  uploadId: 714070

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 6674ba1ee9aa33b4aa8b84b6dc9494ec
+timeCreated: 1582845830
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Snake/Death Down.anim
+  uploadId: 714070

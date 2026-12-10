@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4bf65275037348119d6530bab998961, type: 3}
+  m_Name: Whip_Heavy
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.SweepMoveSettings
+  damage: 10
+  knockbackSpeed: 8
+  knockbackAwayFromAttacker: 0
+  hitstop: 0.06
+  guardDamage: 10
+  damageType: {fileID: 0}
+  onHitDamageOverTime: {fileID: 0}
+  attackTag: {fileID: 11400000, guid: 7900aee1b60304317866352aa5595f71, type: 2}
+  windup: 0.1
+  active: 0.3
+  recovery: 0.25
+  recoveryDeceleration: 60
+  walkSpeedWhileAttacking: 0
+  moveCancelsRecoveryAfter: 0.12
+  assistRange: 0
+  assistAngle: 0
+  chainAfter: 0.08
+  dodgeCancelsRecovery: 1
+  dodgeCancelAfter: 0
+  skillCancelsRecovery: 1
+  skillCancelAfter: 0
+  energyOnHit: 5
+  minChargeTime: 0.15
+  fullChargeTime: 0.7
+  chargeCurve:
+    useCurve: 1
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 2
+        outSlope: 2
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  damageAtFullCharge: 20
+  knockbackAtFullCharge: 12
+  chargeMoveSpeedMultiplier: 0.5
+  guardDamageAtFullCharge: 20
+  breaksGuard: 0
+  guardBreakMinCharge: 1
+  radiusMin: 2
+  radiusMax: 3
+  sweepDegrees: 360
+  counterClockwise: 1

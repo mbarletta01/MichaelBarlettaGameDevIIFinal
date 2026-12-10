@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 11076665fb14d254ca1df22c87ecfed1
+timeCreated: 1446649409
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Goblin Thug/Walk Down.anim
+  uploadId: 714070

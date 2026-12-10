@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8e52d759f4004848a3ac08d635fe9b7, type: 3}
+  m_Name: Burn_HotFloor
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.DamageOverTimeConfig
+  damageType: {fileID: 11400000, guid: 14b04ae4a318d0146a2d42ef394062bf, type: 2}
+  tickDamage: 1
+  tickInterval: 0.5
+  duration: 1.5
+  maxStacks: 3
+  armorApplies: 0
+  ticksThroughInvulnerability: 1
+  summary: 3 ticks over 1.5s = 3 damage per stack (9 at 3 stacks), before resistances

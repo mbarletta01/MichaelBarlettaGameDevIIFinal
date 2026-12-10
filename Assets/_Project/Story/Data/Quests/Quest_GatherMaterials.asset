@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4c2af92f6f5a8a4480f0756ba3ca58e, type: 3}
+  m_Name: Quest_GatherMaterials
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.QuestDefinition
+  id: 7869db86096129445b030e93d30e2fe5
+  title: Gather Materials
+  description: The villager could use a few scraps of Common Material.
+  objectivesInOrder: 1
+  objectives:
+  - Description: Find 3 Common Material
+    Type: 1
+    TargetEnemy: {fileID: 0}
+    TargetItem: {fileID: 11400000, guid: 57e97b4bccce81e4ea936c812c636050, type: 2}
+    TargetDialogue: {fileID: 0}
+    TargetId: 
+    RequiredCount: 3
+  - Description: Bring them to the Villager
+    Type: 2
+    TargetEnemy: {fileID: 0}
+    TargetItem: {fileID: 0}
+    TargetDialogue: {fileID: 11400000, guid: 152d7737570331a48bacbb6c8d308966, type: 2}
+    TargetId: 
+    RequiredCount: 1
+  rewardCoins: 25
+  rewardItems: []
+  followUpQuest: {fileID: 0}

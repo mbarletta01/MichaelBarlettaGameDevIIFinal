@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 63af526e3beb25c4e9a1c57291e1ede8, type: 3}
+  m_Name: ContentCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.ContentCatalog
+  items:
+  - {fileID: 11400000, guid: ff9612b8b8b69408f9d254a057aca107, type: 2}
+  - {fileID: 11400000, guid: ecdda6ca6a6684bad9e1e6b95b78f43c, type: 2}
+  - {fileID: 11400000, guid: ecabdb1ac173543139f0a0f819d2dcb7, type: 2}
+  - {fileID: 11400000, guid: bd9bd0cb99ef5c848a34f628123f4790, type: 2}
+  - {fileID: 11400000, guid: 9268870d181381847a266e06a9a2f9ad, type: 2}
+  - {fileID: 11400000, guid: a37a16fd643ef434d9da2d661f8b39c2, type: 2}
+  - {fileID: 11400000, guid: d5967f2ebed3f8842bee554085fad089, type: 2}
+  - {fileID: 11400000, guid: 1625d0a247580194084c094d3c2c5de0, type: 2}
+  - {fileID: 11400000, guid: b8a7362d3d50a8d4982ebe1082751187, type: 2}
+  - {fileID: 11400000, guid: 33833d029b19ea54fa16e0ebd5644151, type: 2}
+  - {fileID: 11400000, guid: a41e6ff2d266cfd479a44d008b448ca7, type: 2}
+  - {fileID: 11400000, guid: 3ec4da2ffe7db804fb10e1e28e926bf7, type: 2}
+  - {fileID: 11400000, guid: 98015034ff28d804e989886a6e100538, type: 2}
+  - {fileID: 11400000, guid: 57e97b4bccce81e4ea936c812c636050, type: 2}
+  - {fileID: 11400000, guid: a09393bc17bba5540a0ca3f09c0a1a05, type: 2}
+  - {fileID: 11400000, guid: 4ecb52715c28d1545aa7a45bae22c8e4, type: 2}
+  - {fileID: 11400000, guid: 23d578b8de960934bb122e23744dc896, type: 2}
+  - {fileID: 11400000, guid: 75a03a462c61b477cb7e2c21fef72819, type: 2}
+  - {fileID: 11400000, guid: 8cda8099a7f344734be16d08b3adb821, type: 2}
+  - {fileID: 11400000, guid: bbaa76ebbbdd44720ba2a0010e478d6a, type: 2}
+  quests:
+  - {fileID: 11400000, guid: 7869db86096129445b030e93d30e2fe5, type: 2}
+  - {fileID: 11400000, guid: 4f8783f25396c874899d0b6b5c5d6002, type: 2}
+  speakers:
+  - {fileID: 11400000, guid: bd46333abf18796409df1556dbdd2415, type: 2}
+  - {fileID: 11400000, guid: ba3fe6e8cc48d47499b963dbb2873226, type: 2}
+  - {fileID: 11400000, guid: e22cdd2a1ec411d46b6723d0edc92290, type: 2}
+  - {fileID: 11400000, guid: 7fedc84439cdb3f4bbfa50d1f70d6537, type: 2}
+  buffs:
+  - {fileID: 11400000, guid: 8ebfc4bd204f3834a84a20314487743e, type: 2}
+  - {fileID: 11400000, guid: e7f03a68f5f70824d89caf9009c5e67e, type: 2}
+  - {fileID: 11400000, guid: 77febc982e42cb1459439f37b88a7db2, type: 2}
+  - {fileID: 11400000, guid: 8ef8854c5970665469d75cdba831429c, type: 2}

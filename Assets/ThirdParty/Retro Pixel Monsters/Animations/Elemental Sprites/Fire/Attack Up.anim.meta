@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d834c92ef9dbdfd409bcfb03a2ae5697
+timeCreated: 1446032587
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Fire/Attack Up.anim
+  uploadId: 714070

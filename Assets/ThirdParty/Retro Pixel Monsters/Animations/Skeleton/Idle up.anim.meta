@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: cd8ee2d1432a7dc4c9e29bb37adb434e
+timeCreated: 1446732449
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Idle up.anim
+  uploadId: 714070

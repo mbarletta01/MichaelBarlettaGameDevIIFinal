@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9e925204915444543974b8146216c170
+timeCreated: 1445985127
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Earth-Ice-Wind/Idle-Walk Right.anim
+  uploadId: 714070

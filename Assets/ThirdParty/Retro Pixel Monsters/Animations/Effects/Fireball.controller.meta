@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 839b99e03705825409ca9f03c7b9b66d
+timeCreated: 1447939259
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Effects/Fireball.controller
+  uploadId: 714070

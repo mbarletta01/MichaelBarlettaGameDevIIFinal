@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56d61a552edeb4041916b48b7d653ce6, type: 3}
+  m_Name: CoopSettings
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.CoopSettings
+  joinButton:
+    m_Name: Join
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: 983b363b-c401-418e-8da0-90e33d616c08
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 731aace4-03b0-43d1-8c54-90a1ba1e4e67
+      m_Path: <Gamepad>/start
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Join
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
+  playerPrefab: {fileID: 5717067837883612059, guid: aecf67e61086a3a4a9452c3051ef7c14, type: 3}
+  maxPlayers: 2
+  spawnOffset: {x: 1.5, y: 0}

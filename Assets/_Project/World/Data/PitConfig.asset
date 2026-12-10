@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e9e41a09adbb0d42ac3e21b35d91b44, type: 3}
+  m_Name: PitConfig
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.PitConfig
+  fallDuration: 0.5
+  edgeGrace: 0.06
+  playerDamage: 10
+  respawnInvulnerability: 1
+  safeGroundMargin: 0.6
+  enemiesFall: 1

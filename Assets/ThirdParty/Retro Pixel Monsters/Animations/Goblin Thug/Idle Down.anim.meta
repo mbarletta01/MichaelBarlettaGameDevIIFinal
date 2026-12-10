@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3511c9432c1f0f14f90f055518bff07c
+timeCreated: 1446648899
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Goblin Thug/Idle Down.anim
+  uploadId: 714070

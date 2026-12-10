@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: a7e119894b57a6947858d32a6d50073b
+timeCreated: 1582829921
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Pinbomb/Idle-Walk Left.anim
+  uploadId: 714070

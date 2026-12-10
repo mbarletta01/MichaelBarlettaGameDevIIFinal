@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e14fdb2f6c20a6d4f957029bebbe85f0
+timeCreated: 1446738804
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Hurt Right.anim
+  uploadId: 714070

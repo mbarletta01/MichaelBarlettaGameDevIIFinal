@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6860221afb0a754dbef957d968120ce, type: 3}
+  m_Name: Item_SmallHeal
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.ItemDefinition
+  id: a09393bc17bba5540a0ca3f09c0a1a05
+  displayName: Small Heal
+  description: 
+  icon: {fileID: 0}
+  placeholderColor: {r: 0.95, g: 0.5, b: 0.55, a: 1}
+  shortTag: 
+  maxStack: 20
+  baseValue: 12
+  isKeyItem: 0
+  healAmount: 30
+  effects: []

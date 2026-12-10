@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d5241b719bac5224690d5c35ab17412a
+timeCreated: 1446032558
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Fire/Death Right.anim
+  uploadId: 714070

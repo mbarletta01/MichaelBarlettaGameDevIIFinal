@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 28f2a8db0058b49fd80fa0b6c9e5cebe, type: 3}
+  m_Name: Gust_Draft
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.World.GustConfig
+  pushSpeed: 2
+  useWeight: 1
+  pushesPlayers: 1
+  pushesEnemies: 1
+  alwaysOn: 1
+  calm: 2.5
+  warning: 0.8
+  blow: 1.5
+  rampIn: 0.2
+  rampOut: 0.3

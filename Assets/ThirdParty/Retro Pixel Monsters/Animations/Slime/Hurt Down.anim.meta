@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d6f27ad926851d4449f85ad2300a6651
+timeCreated: 1446725306
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Slime/Hurt Down.anim
+  uploadId: 714070

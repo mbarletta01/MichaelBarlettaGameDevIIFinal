@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5eb97eb06d343024aa23f6da67ab6af3, type: 3}
+  m_Name: DummyAttackConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.DummyAttackConfig
+  cooldown: 1.2
+  windup: 0.6
+  active: 0.1
+  recovery: 0.4
+  damage: 15
+  knockbackSpeed: 9
+  hitstop: 0.08
+  areaSize: 3
+  triggerRange: 4

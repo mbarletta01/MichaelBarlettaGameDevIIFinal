@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ef65e15daab453f43a4cda63eccdcc54
+timeCreated: 1446732461
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Walk Down.anim
+  uploadId: 714070

@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5d9c773eefab1d0449bb0dc09b152c0f, type: 3}
+  m_Name: Dialogue_Villager
+  m_EditorClassIdentifier: Assembly-CSharp::GarlicGame.Data.DialogueDefinition
+  speakerName: Villager
+  conversations:
+  - Note: after the quest
+    Quest: {fileID: 11400000, guid: 7869db86096129445b030e93d30e2fe5, type: 2}
+    QuestIs: 4
+    RequiresFlag: 
+    UnlessFlag: 
+    Script: Thanks again. Those scraps are already patching my roof.
+    SetFlag: 
+    StartQuest: {fileID: 0}
+    TakeItem: {fileID: 0}
+    TakeCount: 1
+    GiveItem: {fileID: 0}
+    GiveCount: 1
+    GiveCoins: 0
+  - Note: hand-in
+    Quest: {fileID: 11400000, guid: 7869db86096129445b030e93d30e2fe5, type: 2}
+    QuestIs: 3
+    RequiresFlag: 
+    UnlessFlag: 
+    Script: 'You found them! Three pieces, just what I needed.
+
+      Here, for your trouble.'
+    SetFlag: 
+    StartQuest: {fileID: 0}
+    TakeItem: {fileID: 11400000, guid: 57e97b4bccce81e4ea936c812c636050, type: 2}
+    TakeCount: 3
+    GiveItem: {fileID: 0}
+    GiveCount: 1
+    GiveCoins: 0
+  - Note: while looking
+    Quest: {fileID: 11400000, guid: 7869db86096129445b030e93d30e2fe5, type: 2}
+    QuestIs: 2
+    RequiresFlag: 
+    UnlessFlag: 
+    Script: 'Any luck? I need three pieces of Common Material.
+
+      # the journal (J) shows the count
+
+      Check your bag with Tab, and your journal with J.'
+    SetFlag: 
+    StartQuest: {fileID: 0}
+    TakeItem: {fileID: 0}
+    TakeCount: 1
+    GiveItem: {fileID: 0}
+    GiveCount: 1
+    GiveCoins: 0
+  - Note: first meeting
+    Quest: {fileID: 0}
+    QuestIs: 0
+    RequiresFlag: 
+    UnlessFlag: 
+    Script: 'Careful out there. Things have been restless lately.
+
+      If you find any Common Material lying about, I could use three pieces.
+
+      Bring them to me and I''ll make it worth your while.'
+    SetFlag: 
+    StartQuest: {fileID: 11400000, guid: 7869db86096129445b030e93d30e2fe5, type: 2}
+    TakeItem: {fileID: 0}
+    TakeCount: 1
+    GiveItem: {fileID: 0}
+    GiveCount: 1
+    GiveCoins: 0

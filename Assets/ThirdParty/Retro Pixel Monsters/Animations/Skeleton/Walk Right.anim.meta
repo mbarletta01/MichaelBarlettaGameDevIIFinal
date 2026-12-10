@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 47a2945d9018d3047992af7fb93eed6e
+timeCreated: 1446732495
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Walk Right.anim
+  uploadId: 714070

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3bdcf8d8a9a5a6b479ae8068c35103f4
+timeCreated: 1445984849
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Earth-Ice-Wind/Earth-Ice-Wind Sprite.controller
+  uploadId: 714070

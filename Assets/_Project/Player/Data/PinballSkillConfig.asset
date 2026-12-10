@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67b2f042adaea4d44bd9a1bfc3b5d160, type: 3}
+  m_Name: PinballSkillConfig
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.PinballSkillConfig
+  energyCost: 30
+  cooldown: 0.5
+  minWindUpTime: 0.15
+  fullWindUpTime: 0.7
+  windUpTimeScale: 0.25
+  slowMotionEase: 0.1
+  slowMotionEaseCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  maxSlowMotionTime: 2.5
+  slowMotionReleaseTime: 0.8
+  windUpDeceleration: 60
+  inputBuffer: 0.12
+  mouseAim: 1
+  aimTurnSpeed: 540
+  dodgeCancelsWindUp: 1
+  fineAim: 1
+  nudgeStep: 1
+  nudgeRepeatDelay: 0.25
+  nudgeHoldSpeed: 30
+  nudgeHoldMaxSpeed: 120
+  nudgeRampTime: 0.8
+  chargeCurve:
+    useCurve: 1
+    curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 2
+        outSlope: 2
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  crossesPits: 1
+  launchSpeedMin: 14
+  launchSpeedMax: 26
+  maxSpeed: 32
+  friction: 6
+  wallBounceKeep: 0.85
+  enemyBounceKeep: 0.8
+  stopSpeed: 5
+  maxDuration: 4
+  maxBounces: 0
+  useFlipper: 1
+  windowBefore: 0.1
+  windowAfter: 0.12
+  flipSpeedBoost: 1.1
+  flipAimAngle: 30
+  earlyPressFails: 1
+  damageMin: 12
+  damageMax: 24
+  speedScalesDamage: 1
+  knockback: 4
+  hitstop: 0.05
+  wallHitstop: 0
+  sameTargetRehitDelay: 0.12
+  breaksGuard: 0
+  guardBreakMinCharge: 1
+  damageType: {fileID: 0}
+  onHitDamageOverTime: {fileID: 0}
+  attackTag: {fileID: 11400000, guid: 4ed02da852e2c4807bbfc18d3cf90fa4, type: 2}
+  previewBounces: 3
+  previewLength: 14
+  exitSpeed: 6
+  invulnerableDuringFlight: 1
+  dodgeCancelsFlight: 1
+  attackCancelsFlight: 1
+  skillsCancelFlight: 1
+  cancelOnlyAfterBounce: 1

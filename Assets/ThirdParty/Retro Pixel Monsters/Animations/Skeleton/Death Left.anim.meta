@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d697e6eab752f0848b156ce7a4322ab4
+timeCreated: 1446739751
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Skeleton/Death Left.anim
+  uploadId: 714070

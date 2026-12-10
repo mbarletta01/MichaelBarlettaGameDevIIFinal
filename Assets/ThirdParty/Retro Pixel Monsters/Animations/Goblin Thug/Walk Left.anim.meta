@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 23639aa69418d3449842ece8ad8598e7
+timeCreated: 1446649560
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Goblin Thug/Walk Left.anim
+  uploadId: 714070

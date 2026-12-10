@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a87c69b3470454844a392b54b1d74179, type: 3}
+  m_Name: Ability_Gather
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.AbilityDefinition
+  id: 516cd234ddff948589fc02d160a8d4cc
+  displayName: Gather
+  description: Throw a vortex that drags enemies together and staggers them. Then ricochet the clump.
+  icon: {fileID: 0}
+  placeholderColor: {r: 0.45, g: 0.8, b: 0.75, a: 1}
+  shortTag: 

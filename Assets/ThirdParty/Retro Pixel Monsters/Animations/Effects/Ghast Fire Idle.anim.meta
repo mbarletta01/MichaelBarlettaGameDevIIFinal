@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 20adc2ebddd594749be4a19b6f063d74
+timeCreated: 1447940838
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Effects/Ghast Fire Idle.anim
+  uploadId: 714070

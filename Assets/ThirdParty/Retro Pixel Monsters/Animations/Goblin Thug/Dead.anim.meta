@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 174e52187b5d7c54e8b239ca0f043a0c
+timeCreated: 1446650516
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Goblin Thug/Dead.anim
+  uploadId: 714070

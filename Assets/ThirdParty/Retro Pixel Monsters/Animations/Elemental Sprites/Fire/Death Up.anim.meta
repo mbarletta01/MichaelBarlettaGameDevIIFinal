@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 5bd41f160064c1a4fa8a2c3699340d3c
+timeCreated: 1446032571
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Fire/Death Up.anim
+  uploadId: 714070

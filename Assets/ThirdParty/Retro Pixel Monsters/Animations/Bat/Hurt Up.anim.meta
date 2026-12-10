@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e72d1715a2cb9714c827111aeab9f620
+timeCreated: 1521649740
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Bat/Hurt Up.anim
+  uploadId: 714070

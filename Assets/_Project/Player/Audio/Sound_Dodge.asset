@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a40fa7e65856004bab7e5a8d20cc4ab, type: 3}
+  m_Name: Sound_Dodge
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.SoundEffect
+  clips:
+  - {fileID: 8300000, guid: 68bfd031cc78f3940a5f95829fc2a915, type: 3}
+  - {fileID: 8300000, guid: e07efd4aabbe9f042a505c678d659ccd, type: 3}
+  volume: 0.5
+  volumeVariation: 0.1
+  pitchRange: {x: 0.95, y: 1.1}
+  minInterval: 0.04

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a87c69b3470454844a392b54b1d74179, type: 3}
+  m_Name: Ability_Spin
+  m_EditorClassIdentifier: GarlicGame::GarlicGame.Data.AbilityDefinition
+  id: be78aab1699b54faab06a1d3e4cd0ab8
+  displayName: Spin
+  description: A steerable spin. Tap to whip it faster. Drills through soft ground.
+  icon: {fileID: 0}
+  placeholderColor: {r: 1, g: 0.65, b: 0.3, a: 1}
+  shortTag: 

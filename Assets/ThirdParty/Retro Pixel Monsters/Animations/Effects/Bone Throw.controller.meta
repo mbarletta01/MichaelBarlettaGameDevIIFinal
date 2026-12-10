@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 0b5b0beb719f8ad4e8f62141a3e73aa2
+timeCreated: 1447939481
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Effects/Bone Throw.controller
+  uploadId: 714070

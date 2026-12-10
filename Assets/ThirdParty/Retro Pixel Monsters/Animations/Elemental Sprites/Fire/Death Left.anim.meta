@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c51f1f8beb406384dbd5b4a289870a21
+timeCreated: 1446032564
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Animations/Elemental Sprites/Fire/Death Left.anim
+  uploadId: 714070

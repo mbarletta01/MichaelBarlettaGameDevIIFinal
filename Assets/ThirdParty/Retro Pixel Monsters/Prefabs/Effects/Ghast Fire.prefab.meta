@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 08c3f7837aeb6a44aab4c3240a7b4b94
+timeCreated: 1447941121
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 50467
+  packageName: Retro Pixel Monsters
+  packageVersion: 1.5.1
+  assetPath: Assets/Resources/Retro Pixel Monsters/Prefabs/Effects/Ghast Fire.prefab
+  uploadId: 714070
